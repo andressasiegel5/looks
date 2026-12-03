@@ -22,7 +22,7 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 
 | Código | Peça | Cor | Detalhes | Status |
 |---|---|---|---|---|
-| SAI-02 | Saia midi slip estampa animal (H&M) | Creme com risquinhos marrom-escuros miúdos | Estampa animal muito miúda e densa. Cetim fluido, corte enviesado rente ao corpo, cintura alta com elástico, comprimento até o meio da canela | ✅ |
+| SAI-02 | Saia midi slip estampa animal (H&M) | Creme com risquinhos marrom-escuros miúdos | Estampa animal muito miúda e densa. Cetim fluido, corte enviesado rente ao corpo, cintura alta com elástico, comprimento até o meio da canela | 🎁 não tem mais (03/12) |
 | SAI-03 | Saia midi transpassada de linho | Verde-menta (sálvia) | Envelope com nó na lateral, barra assimétrica, cintura alta, linho, comprimento midi | 🎁 não usa mais (fora dos looks) |
 | SAI-04 | Saia curta com barra de pégasos (Lança Perfume) | Azul-marinho médio com barra bege-dourada | Sarja de alfaiataria, reta, curta (acima do joelho); faixa larga de cetim bege-dourado na barra com aplicações de pégasos (cavalos alados) em metal dourado rosé | ✅ |
 | SAI-05 | Saia lápis de malha (bandage) | Preta | Malha encorpada com nervuras horizontais sutis em relevo, cintura alta, justa no corpo, comprimento até o joelho | ✅ |
@@ -183,7 +183,7 @@ Cadastrados a partir do que ela contou (sem foto ainda: pedir foto para confirma
 | SAP-04 | Tênis Stella (Larroude) | Camurça marrom caramelo com couro off-white | Tênis retrô baixo de camurça caramelo, faixa curva e calcanhar off-white, furinhos laterais, cadarço off-white, sola branca fina. Casual | ✅ |
 | SAP-08 | Sapatilha slingback | Marrom claro (caramelo/nude) | Sapatilha baixa com tira de elástico atrás do calcanhar. Escritório e dias amenos/quentes | ✅ |
 | SAP-09 | Tênis Adidas Samba | Branco com 3 listras pretas | Clássico: couro branco, 3 listras pretas, biqueira de camurça cinza-clara, sola de borracha caramelo (gum). Casual | ✅ |
-| SAP-11 | Bota cano alto (Zara) | Preta | Couro sintético levemente craquelado, cano reto até abaixo do joelho, bico quadrado, salto alto bloco fino (~9 cm). Evitar chuva forte | ✅ |
+| SAP-11 | Bota cano alto (Zara) | Preta | Couro sintético levemente craquelado, cano reto até abaixo do joelho, bico quadrado, salto alto bloco fino (~9 cm). Evitar chuva forte | 🎁 não tem mais (03/12) |
 | SAP-05 | Sapato de bico fino com salto bloco | Preto | Salto médio bloco, bico fino. Mais arrumado: escritório, saia lápis, alfaiataria | ✅ |
 | SAP-06 | Bota cano médio/baixo | Marrom | Cano baixo-médio (ankle boot). Dias frios, com calça ou saia midi + meia-calça | ✅ |
 | SAP-07 | Bota cano médio/baixo | Preta | Cano baixo-médio (ankle boot). Dias frios, com calça ou saia + meia-calça | ✅ |
