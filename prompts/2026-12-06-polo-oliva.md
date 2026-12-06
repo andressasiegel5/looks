@@ -9,12 +9,12 @@ A MODELO (a mesma em todas as fotos): Mulher magra e esguia, 1,68 m, cerca de 56
 
 A PEÇA (a mesma nas 6 fotos, descrever fielmente): blusa polo feminina de malha canelada fininha (ribana de algodão) VERDE-OLIVA militar, gola polo pontuda grande de lapela com decote V aberto sem botões, manga curta, justa no corpo, comprimento na cintura, usada por dentro da parte de baixo.
 
-LOOKS (escritório em dias de calor com chuva; o escritório é frio, então sempre há uma terceira peça):
-1. Polo + calça de alfaiataria creme de cintura alta, pregas e perna larga + cinto fino caramelo com fivela dourada + blazer creme alongado aberto nos ombros + tênis Adidas Samba branco com listras pretas + bolsa de ombro off-white estruturada.
-2. Polo + saia midi de alfaiataria preta reta com fenda + cardigã fino preto nos ombros + bota preta de cano baixo + mini bolsa preta matelassê; coque baixo e óculos pequenos.
-3. Polo + calça jeans azul-claro reta comprida arrastando + trench coat curto cáqui aberto + tênis Veja branco de couro com V preto + bolsa de palha trançada marrom café; cabelo solto liso.
-4. Polo + bermuda de alfaiataria longa marrom chocolate (até o joelho) + blazer marrom chocolate aberto (só ele levemente oversized) + sapatilha slingback marrom clara + bolsa de mão caramelo croco.
-5. Polo + saia midi plissada de cetim cor champanhe + cardigã de tricô fino creme nos ombros + bota marrom de cano baixo + bolsa estruturada vinho; rabo baixo.
-6. Polo + calça de alfaiataria cinza mescla reta + colete de alfaiataria cinza por cima aberto + sapato preto de bico com salto bloco + carteira envelope preta; argolas douradas.
+LOOKS (escritório em dias de calor com chuva; sempre uma terceira peça):
+1. Polo + calça wide leg de alfaiataria OFF-WHITE de cintura alta com vinco, longa cobrindo o sapato + blazer de crepe off-white alongado com lapela pontuda larga, aberto + tênis Adidas Samba branco com 3 listras pretas + bolsa de ombro off-white estruturada.
+2. Polo + saia lápis PRETA de malha encorpada com nervuras horizontais sutis, justa, midi + blazer preto trespassado acinturado com 6 botões dourados, aberto + bota preta de cano baixo + mini bolsa preta matelassê; coque baixo.
+3. Polo + calça de alfaiataria larga MARROM CAFÉ de cintura alta + blazer longo pied-de-poule miúdo marrom, caramelo e preto, aberto + bota marrom de cano baixo + bolsa de mão caramelo croco.
+4. Polo + calça de alfaiataria larga CINZA MESCLA CLARO de cintura alta + blazer de malha leve cinza mescla claro aberto com mangas dobradas + tênis Veja branco de couro com V preto + bolsa de palha trançada marrom café; cabelo solto liso.
+5. Polo + saia midi plissada PRETA de crepe fluido com pregas largas + blazer curto (cropped) xadrez príncipe de gales miúdo preto, branco, bege e vinho + bota preta de cano baixo + bolsa estruturada vinho; rabo baixo.
+6. Polo + saia longa de cetim OFF-WHITE PÉROLA fluida enviesada + colete de alfaiataria espinha de peixe bege claro com decote V aberto por cima + tênis Adidas Samba + bolsa de ombro off-white; argolas douradas.
 
 Sem texto, sem logotipos.
