@@ -86,6 +86,7 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 | BLU-39 | Blusa Elsa (Morina) | Marrom | Poliamida fluida, gola alta canoa, sem manga com ombro estruturado, corpo franzido e barra/cós ajustado no quadril (efeito blusa-body) | ✅ chegou 19/11 |
 | BLU-40 | Blusa de renda Mulan (Morina) | Chocolate / marrom rosado | Renda de tricô texturizada, decote ombro a ombro (ombros de fora) com gola dobrada larga, manga 3/4 justa, curta na cintura | ✅ chegou 19/11 |
 | BLU-41 | Blusa canelada Laila (Morina) | Off-white | Malha canelada justa, gola redonda alta, cava americana (regata), comprimento na cintura | ✅ chegou 19/11 |
+| BLU-42 | Polo canelada (DSA Clothes, Shopee) | Verde-oliva | Malha canelada fininha de algodão, gola polo grande com decote V sem botões, manga curta, justa, na cintura. R$ 33 | 💭 desejo |
 | SUE-01 | Suéter Future Knit (Insider) | Taupe (bege acinzentado) | Tricô macio levemente felpudo, gola redonda, punhos e barra canelados, caimento reto, comprimento no quadril | ✅ |
 | BLU-19 | Regata gola alta Tech (Insider) | Azul petróleo | Malha tecnológica lisa e fosca, gola alta, mini manga caída no ombro, caimento reto ajustado | ✅ |
 | BLU-23 | Regata gola alta Tech (Insider) | Preta | Mesma modelagem da BLU-19 | ✅ |

@@ -253,3 +253,4 @@ para não precisar pensar no que vestir de manhã para o trabalho.
 - [Morina · trabalho-4 (21/11)](looks/2026-11-morina-trabalho-4/)
 - [Morina · trabalho-5 (21/11)](looks/2026-11-morina-trabalho-5/)
 - [Morina · especiais (21/11)](looks/2026-11-morina-especiais/)
+- [Polo oliva (desejo)](looks/2026-12-polo-oliva/)
