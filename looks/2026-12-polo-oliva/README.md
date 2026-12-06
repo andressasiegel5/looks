@@ -1,12 +1,12 @@
-# Polo oliva (BLU-42, desejo)
+# Polo oliva (BLU-42, desejo) — só com peças dela
 
 ![grade](grade-6-looks.png)
 
-1. Polo + creme e Samba: BLU-42, SAP-09, BOL-05, Calça creme de pregas, Cinto caramelo, Blazer creme
-2. Polo + lápis preta: BLU-42, SAP-07, BOL-06, Saia midi preta com fenda, Cardigã preto nos ombros
-3. Polo + jeans claro: BLU-42, SAP-03, BOL-07, Jeans claro reto, Trench curto cáqui
-4. Polo + bermuda chocolate: BLU-42, SAP-08, BOL-02, Bermuda de alfaiataria chocolate, Blazer chocolate
-5. Polo + plissada champanhe: BLU-42, SAP-06, BOL-01, Saia plissada champanhe, Cardigã creme nos ombros
-6. Polo + colete cinza: BLU-42, SAP-05, BOL-09, Calça cinza reta, Colete cinza
+1. Polo + off-white e Samba: BLU-42, CAL-03, BLA-08, SAP-09, BOL-05
+2. Polo + lápis preta: BLU-42, SAI-05, BLA-05, SAP-07, BOL-06
+3. Polo + café e pied-de-poule: BLU-42, CAL-05, BLA-06, SAP-06, BOL-02
+4. Polo + tudo cinza: BLU-42, CAL-04, BLA-07, SAP-03, BOL-07
+5. Polo + plissada preta: BLU-42, SAI-10, BLA-09, SAP-07, BOL-01
+6. Polo + cetim e colete: BLU-42, SAI-11, COL-04, SAP-09, BOL-05
 
-Removidos a pedido (ela não tem): 3 (jeans claro) e 4 (bermuda chocolate). Prompt já reescrito só com peças dela, aguardando crédito na OpenAI.
+Versão anterior (peças que ela não tem): grade-v1-pecas-novas.png
