@@ -85,6 +85,7 @@ Faça commit e push depois de cada alteração.
 - **Fora do trabalho (🏠)**: jaquetas jeans JAQ-01, JAQ-04, JAQ-05; conjunto caramelo BLU-38 + CAL-06 (cozy, só casa/fim de semana) e os shorts CAL-08, CAL-09, CAL-10, CAL-11. Nunca em looks de trabalho nem na aba semana.
 - **Chegada com data**: mapa `CHEGA` no app ({código: "AAAA-MM-DD"}); a peça só entra em looks de dias a partir dessa data. Morina (CAL-20, SAI-11, BLU-39/40/41, VES-07, VES-08) chegou em 19/11 (CHEGA vazio). VES-08 (tule) é festa.
 - **📦 A caminho**: lista `A_CAMINHO` no app (vazia: CAL-03/04/05 e SAI-01/02 chegaram em 13/11). Peça comprada que não chegou entra ali até ela avisar.
+- **Ela não gosta de jeans nem de trench coat**: não sugerir em compras nem em looks novos.
 - **Peças que ela evita**: sobretudo rosa CAS-07 (💰 provável venda: não usar), parka CAS-02 e jeans CAL-14/CAL-15. Só em extremo (máx ≤ 12 °C ou chuva forte o dia todo).
 - Não repetir a mesma peça principal na semana; variar saia/calça.
 - Responder com tabela dia | previsão | look (códigos + nomes) e oferecer gerar a imagem (grade de 5, uma geração).
