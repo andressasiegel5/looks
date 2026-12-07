@@ -1329,7 +1329,7 @@ function climaOk(pecas, extras, d) {
   const quente = pecas.some(c => c.startsWith("SUE-") || QUENTES.includes(c) || (c === "CAS-06" && mangaLongaPorBaixo)) || (extras || []).some(x => /suéter|tricô grosso/i.test(x));
   if ((d.max <= 19 || d.min <= 10) && !quente) return false;
   if (d.max >= 24 && pecas.some(c => c.startsWith("SUE-") || c.startsWith("CAS-") || ["VES-02","BLU-37","JAQ-07","CAL-07","CAL-19"].includes(c))) return false;
-  if (d.max >= 27 && pecas.some(c => BY[c] && !/regata/i.test(BY[c].nome) && /tricô|couro|lã|veludo|cotelê|bomber|pied-de-poule|tweed/i.test(BY[c].nome + " " + BY[c].det))) return false; // calor forte
+  if (d.max >= 26 && pecas.some(c => BY[c] && !/regata/i.test(BY[c].nome) && /tricô|couro|lã|veludo|cotelê|bomber|pied-de-poule|tweed/i.test(BY[c].nome + " " + BY[c].det))) return false; // calor forte
   return true;
 }
 function pickReplacement(id, relax = 0) {

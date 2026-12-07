@@ -112,7 +112,7 @@ Faça commit e push depois de cada alteração.
 - Toggle "🩹 pé machucado" (`state.soTenis`, localStorage): só looks sem salto/bota e sem saia lápis/curta; usar tênis (Veja ou Samba).
 - (antes: só HOJE com até 10 opções; Peças não repetem mais de 2x nas opções.
 - Dia quente (máx ≥ 24 °C): `climaOk` tira suéter, casaco, vestido-suéter, veludo, legging, flare de malha.
-- Calor forte (máx ≥ 27 °C): `climaOk` também tira peças de tricô, couro, lã, veludo, cotelê, bomber, pied-de-poule e tweed (regatas ficam).
+- Calor forte (máx ≥ 26 °C): `climaOk` também tira peças de tricô, couro, lã, veludo, cotelê, bomber, pied-de-poule e tweed (regatas ficam).
 
 ## Semana rolante
 - A aba semana mostra só de hoje em diante e completa até 5 dias úteis (função `rolarSemana`): dias novos ganham 3 looks
