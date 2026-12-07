@@ -185,6 +185,7 @@ Cadastrados a partir do que ela contou (sem foto ainda: pedir foto para confirma
 | SAP-08 | Sapatilha slingback | Marrom claro (caramelo/nude) | Sapatilha baixa com tira de elástico atrás do calcanhar. Escritório e dias amenos/quentes | ✅ |
 | SAP-09 | Tênis Adidas Samba | Branco com 3 listras pretas | Clássico: couro branco, 3 listras pretas, biqueira de camurça cinza-clara, sola de borracha caramelo (gum). Casual | ✅ |
 | SAP-11 | Bota cano alto (Zara) | Preta | Couro sintético levemente craquelado, cano reto até abaixo do joelho, bico quadrado, salto alto bloco fino (~9 cm). Evitar chuva forte | 🎁 não tem mais (03/12) |
+| SAP-12 | Sandália pescador (Zara) | Off-white | Couro, tiras largas entrelaçadas na frente, tira em T com fivela dourada, forro caramelo, rasteira. R$ 279 | 💭 desejo |
 | SAP-05 | Sapato de bico fino com salto bloco | Preto | Salto médio bloco, bico fino. Mais arrumado: escritório, saia lápis, alfaiataria | ✅ |
 | SAP-06 | Bota cano médio/baixo | Marrom | Cano baixo-médio (ankle boot). Dias frios, com calça ou saia midi + meia-calça | ✅ |
 | SAP-07 | Bota cano médio/baixo | Preta | Cano baixo-médio (ankle boot). Dias frios, com calça ou saia + meia-calça | ✅ |
