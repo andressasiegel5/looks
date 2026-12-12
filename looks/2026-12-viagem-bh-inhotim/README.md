@@ -24,3 +24,25 @@ Combinações extras (sem foto):
 - SAI-11 + ALU-05 body + ALU-03 casaquinho bordado + tênis Zara (passeio BH)
 - SAI-11 + ALU-01 renda off-white (tom sobre tom, com top nude)
 - BLU-40 + CAL-03 / ALU-04 / SAI-10
+
+## Dia e noite 16–23/12 (sem nada por cima)
+
+![1](semana-1.png)
+![2](semana-2.png)
+![3](semana-3.png)
+
+- v1-01 qua 16 · dia: ALU-05 + CAL-03 + SAP-13 + BOL-07
+- v1-02 qua 16 · noite: ALU-02 + SAI-11 + SAP-02 + BOL-09
+- v1-03 qui 17 Inhotim · dia: ALU-05 + ALU-04 + SAP-13 + BOL-07
+- v1-04 qui 17 · noite: BLU-40 + CAL-03 + SAP-02 + BOL-09
+- v1-05 sex 18 · dia: ALU-01 + SAI-10 + SAP-13 + BOL-08
+- v1-06 sex 18 · noite: ALU-02 + ALU-04 + SAP-02 + BOL-09
+- v1-07 sáb 19 · dia: ALU-03 + CAL-03 + SAP-13 + BOL-07
+- v1-08 sáb 19 · noite: BLU-40 + SAI-11 + SAP-10 + BOL-09
+- v1-09 dom 20 · dia: ALU-05 + SAI-11 + SAP-13 + BOL-07
+- v1-10 dom 20 · noite: ALU-02 + SAI-10 + SAP-10 + BOL-09
+- v1-11 seg 21 passeio BH · dia: ALU-01 + CAL-03 + SAP-13 + BOL-08
+- v1-12 seg 21 · noite: BLU-40 + SAI-10 + SAP-10 + BOL-09
+- v1-13 ter 22 · dia: ALU-03 + ALU-04 + SAP-13 + BOL-07
+- v1-14 ter 22 · noite: ALU-01 + SAI-11 + SAP-02 + BOL-09
+- v1-15 qua 23 volta · dia: ALU-05 + SAI-10 + SAP-13 + BOL-07
