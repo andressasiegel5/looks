@@ -171,6 +171,18 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 | CAS-05 | Parka leve/camisa utilitária (Zara) | Verde-oliva | Tecido fluido tipo sarja de viscose, gola alta de camisa, botões de pressão dourados, bolsos com lapela, cordão na cintura, mangas dobráveis com presilha, comprimento no meio da coxa | ✅ |
 | TRE-01 | Trench coat | Bege | Clássico com faixa | ❓ |
 
+## 🔁 Alugadas (viagem BH / Inhotim, dez/2026)
+
+Temporárias: só entram nos looks da viagem, nunca nos de trabalho. Fotos em `guarda-roupa/alugadas/`.
+
+| Código | Peça | Cor | Detalhes | Status |
+|---|---|---|---|---|
+| ALU-01 | Blusa de renda gola alta | Off-white marfim | Renda elástica floral (rosas) transparente e levemente franzida, gola alta, manga curta até o meio do braço, caimento reto. Pede top/bralette nude ou marrom por baixo | 🔁 alugada |
+| ALU-02 | Blusa/body frente-única drapeada | Chocolate (marrom-escuro avermelhado) | Malha fluida, gola alta franzida amarrada na nuca, cava americana (ombros de fora), blusê com elástico na cintura e franzido lateral no quadril | 🔁 alugada |
+| ALU-03 | Casaquinho/kimono bordado (Muna) | Preto com bordado off-white | Algodão leve, amarração na frente, mangas bufantes 3/4, peplum franzido, bordado em cordão off-white de ramos/arabescos nos ombros e na barra. Tam. P | 🔁 alugada |
+| ALU-04 | Saia longa xadrez | Marrom café, caramelo e bege | Tecido leve fluido (viscose/linho amassado), xadrez grande, cintura alta, recortes em ponta (godês) que abrem a saia, longa até o tornozelo | 🔁 alugada |
+| ALU-05 | Body/regata decote quadrado | Marrom café | Malha lisa com elastano, justa, decote quadrado, alças largas, sem manga | 🔁 alugada |
+
 ## Sapatos
 
 Cadastrados a partir do que ela contou (sem foto ainda: pedir foto para confirmar cor/modelo).
