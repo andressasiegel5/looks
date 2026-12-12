@@ -37,6 +37,7 @@ para o ChatGPT criar imagens. Converse sempre em português.
 - **CAS-03 (casaco Shoulder) é marrom acinzentado ESCURO**, não bege (os looks antigos saíram bege e foram removidos).
 - **CAM-06 (camisa Max Mara) é muito larga e longa**: nunca por dentro; só aberta como terceira peça ou como vestido-camisa.
 - Peças marcadas "🎁 vai doar"/"não usa mais" (JAQ-03 jaqueta de camurça, SAI-03 saia verde envelope, SAI-02 saia slip animal, SAP-11 bota cano alto) saíram do app e não entram em nenhum look.
+- Peças "🔁 alugadas" (ALU-xx, viagem BH/Inhotim dez/2026) estão em `SEM_FORA` e só aparecem na coleção "✈️ Viagem BH · Inhotim" (tratada como especial).
 - Peças marcadas "🏃 só exercício" (corta-ventos JAQ-10, JAQ-11) não entram em looks de trabalho; no app têm `tenho: "exercicio"`.
 - Se ela mandar foto, descreva a peça a partir da foto. Fotos do armário: cadastre SÓ a peça em evidência (no centro/em foco);
   ignore as peças dos lados e não pergunte sobre elas.

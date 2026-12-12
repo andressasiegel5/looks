@@ -37,6 +37,7 @@ para não precisar pensar no que vestir de manhã para o trabalho.
 
 ## Coleções
 
+- [✈️ Viagem BH · Inhotim](looks/2026-12-viagem-bh-inhotim/)
 - [Suéter chevron (Kookai) — com as suas peças, 6 looks](looks/2026-11-sueter-chevron-kookai/) ✨
 - [Body de veludo com costas de tule — com as suas peças, 6 looks](looks/2026-11-body-veludo-tule/) ✨
 - [Suéter meio-zíper listrado — com as suas peças, 6 looks](looks/2026-11-sueter-meio-ziper/) ✨
