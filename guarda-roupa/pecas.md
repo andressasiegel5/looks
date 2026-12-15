@@ -182,6 +182,7 @@ Temporárias: só entram nos looks da viagem, nunca nos de trabalho. Fotos em `g
 | ALU-03 | Casaquinho/kimono bordado (Muna) | Preto com bordado off-white | Algodão leve, amarração na frente, mangas bufantes 3/4, peplum franzido, bordado em cordão off-white de ramos/arabescos nos ombros e na barra. Tam. P | 🔁 alugada |
 | ALU-04 | Saia longa xadrez | Marrom café, caramelo e bege | Tecido leve fluido (viscose/linho amassado), xadrez grande, cintura alta, recortes em ponta (godês) que abrem a saia, longa até o tornozelo | 🔁 alugada |
 | ALU-05 | Body/regata decote quadrado | Marrom café | Malha lisa com elastano, justa, decote quadrado, alças largas, sem manga | 🔁 alugada |
+| ALU-06 | Saia slip de cetim com renda | Marrom chocolate com renda preta | Cetim fluido com brilho, cós de elástico franzido, corte enviesado, midi longa, barra assimétrica com renda preta (chantilly com cílios) em diagonal | 🔁 alugada |
 
 ## Sapatos
 

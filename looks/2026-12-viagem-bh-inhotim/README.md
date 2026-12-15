@@ -46,3 +46,7 @@ Combinações extras (sem foto):
 - v1-13 ter 22 · dia: ALU-03 + ALU-04 + SAP-13 + BOL-07
 - v1-14 ter 22 · noite: ALU-01 + SAI-11 + SAP-02 + BOL-09
 - v1-15 qua 23 volta · dia: ALU-05 + SAI-10 + SAP-13 + BOL-07
+
+## Look do avião (qua 16/12)
+ALU-06 saia slip cetim marrom com renda + BLU-41 regata off-white (ou ALU-05 body) + meia-calça fina nude + tênis Gucci Tennis 1977 (lona GG bege) + casaco Shoulder CAS-03 + bolsa preta pequena (BOL-06/BOL-09).
+Noites com ALU-06: + ALU-02 frente-única chocolate ou BLU-40 renda Mulan, slingback café.
