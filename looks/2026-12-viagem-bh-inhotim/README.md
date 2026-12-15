@@ -50,3 +50,14 @@ Combinações extras (sem foto):
 ## Look do avião (qua 16/12)
 ALU-06 saia slip cetim marrom com renda + BLU-41 regata off-white (ou ALU-05 body) + meia-calça fina nude + tênis Gucci Tennis 1977 (lona GG bege) + casaco Shoulder CAS-03 + bolsa preta pequena (BOL-06/BOL-09).
 Noites com ALU-06: + ALU-02 frente-única chocolate ou BLU-40 renda Mulan, slingback café.
+
+## Opções do avião
+
+![avião](aviao.png)
+
+- av-01 Avião · tech preta + cardigã chocolate: ALU-06 + BLU-22 + CAR-01 + BOL-06
+- av-02 Avião · boxy taupe + casaco Shoulder: ALU-06 + BLU-27 + CAS-03 + BOL-06
+- av-03 Avião · regata tech + blazer preto: ALU-06 + BLU-23 + BLA-05 + BOL-06
+- av-04 Avião · regata preta + suéter camelo: ALU-06 + BLU-34 + SUE-12 + BOL-06
+- av-05 Avião · camiseta branca + Max Mara: ALU-06 + BLU-06 + CAM-06 + BOL-06
+- av-06 Avião · muscle preta + casaco cinza: ALU-06 + BLU-32 + CAS-09 + BOL-06
