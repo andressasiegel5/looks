@@ -330,7 +330,7 @@ const PIECES = [
   P("BLA-02","terceira","Blazer longo","bege areia","alfaiataria oversized"),
   P("BLA-03","terceira","Blazer","azul marinho","alfaiataria acinturada"),
   P("BLA-04","terceira","Blazer","preto","alfaiataria, usado aberto"),
-  P("BLA-05","terceira","Blazer trespassado","preto","alfaiataria acinturada, lapela pontuda, 6 botões dourados com brasão, ombros estruturados, bolsos com lapela, comprimento no quadril", true),
+  P("BLA-05","terceira","Blazer trespassado","preto","alfaiataria acinturada, lapela pontuda, 6 botões dourados com brasão, ombros estruturados, bolsos com lapela, comprimento no quadril · 💰 vai vender", true),
   P("BLA-06","terceira","Blazer longo pied-de-poule","marrom, caramelo e preto","pied-de-poule miúdo, alfaiataria com lapela, comprimento abaixo do quadril, caimento reto levemente solto", true),
   P("BLA-07","terceira","Blazer de malha","cinza mescla claro","Zara; malha leve mesclada, lapela, usado aberto sem botão, mangas dobradas 3/4 com presilha e botão prateado, comprimento no quadril", true),
   P("BLA-08","terceira","Blazer de alfaiataria","off-white","Amaro; crepe fluido, lapela pontuda larga, um botão marrom, bolsos com lapela, alongado abaixo do quadril, caimento reto", true),
@@ -1342,7 +1342,7 @@ const SEM_OPC = Object.fromEntries(SEMANA.dias.flatMap(d => d.opcoes.map(o => [o
 const SEM_INVALIDAS = ["w1109-21"]; // opções base com foto errada
 const A_CAMINHO = [];
 const CHEGA = {}; // Morina chegou 19/11 // usar só a partir da data // 📦 compradas, ainda não chegaram
-const SEM_FORA = ["ALU-01","ALU-02","ALU-03","ALU-04","ALU-05","ALU-06","SAI-02", "SAP-11", "VES-08", "VES-06", "SAI-03", ...A_CAMINHO, "JAQ-01","JAQ-04","JAQ-05","CAS-07","CAS-02","CAL-14","CAL-15","BLU-38","CAL-06","CAL-08","CAL-09","CAL-10","CAL-11","JAQ-10","JAQ-11","JAQ-03"];
+const SEM_FORA = ["ALU-01","ALU-02","ALU-03","ALU-04","ALU-05","ALU-06","SAI-02", "SAP-11", "VES-08", "VES-06", "SAI-03", ...A_CAMINHO, "JAQ-01","JAQ-04","JAQ-05","CAS-07","BLA-05","CAS-02","CAL-14","CAL-15","BLU-38","CAL-06","CAL-08","CAL-09","CAL-10","CAL-11","JAQ-10","JAQ-11","JAQ-03"];
 function semOpt(id) {
   const base = SEM_OPC[id]; const t = (state.trocas || {})[id]; if (!t) return base;
   const l = LOOKS.find(x => x.id === t); if (!l) return base;
