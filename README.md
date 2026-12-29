@@ -256,3 +256,4 @@ para não precisar pensar no que vestir de manhã para o trabalho.
 - [Morina · especiais (21/11)](looks/2026-11-morina-especiais/)
 - [Polo oliva (desejo)](looks/2026-12-polo-oliva/)
 - [Sandália pescador (desejo)](looks/2026-12-sandalia-pescador/)
+- [Promoção Zara · dez/2026](looks/2026-12-zara-promo/)
