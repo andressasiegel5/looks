@@ -15,6 +15,7 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 | VES-06 | Vestido longo frente-única de cetim (Zara) | Preto | Cetim fluido, frente-única com gola alta fechada por botão discreto na nuca, costas totalmente nuas até a cintura, longo até o tornozelo, caimento reto enviesado. ✨ Festa (fora do trabalho) | ✅ ✨ festa |
 | VES-07 | Vestido Power Clarice (Morina) | Chocolate (marrom escuro) | Malha encorpada tipo power/canelada, gola redonda, sem manga, justo, midi abaixo do joelho, fenda lateral com botões | ✅ chegou 19/11 |
 | VES-08 | Vestido de tule Cristina (Morina) | Preto com estampa animal/oncinha em tons de bege e marrom | Tule translúcido estampado com forro curto, gola alta frente-única, sem manga, justo, midi. ✨ Festa | ✅ chegou 19/11 |
+| VES-09 | Vestido midi drapeado (Zara) | Cinza-escuro mescla | Alfaiataria fluida, gola canoa, sem manga (cava com ombrinho), drapeado franzido na lateral da cintura, justo, midi com fenda frontal. Tam. M | 📦 a caminho (5–6/01) |
 | VES-02 | Vestido-suéter de tricô gola alta (Zara) | Marrom acinzentado mescla | Tricô macio, gola alta dobrada, mangas bufantes com punho, caimento solto e reto, CURTO (acima do joelho) | ✅ |
 | VES-01 | Vestido sem manga de lã (Zara) | Cinza chumbo mescla | Lã batida, gola redonda alta rente ao pescoço (não é decote V), sem manga, recorte na cintura, saia levemente evasê, forro caramelo, CURTO: um pouco acima do joelho | ✅ |
 
@@ -32,6 +33,8 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 | SAI-09 | Saia plissada estampada | Preto e off-white | Plissado miúdo (micro plissê) com estampa floral abstrata em pinceladas preto e off-white, cós largo de elástico preto, caimento reto, comprimento até o joelho | ✅ |
 | SAI-10 | Saia plissada midi | Preta | Crepe fluido com pregas largas marcadas (plissado faca), cós de elástico, caimento solto que balança ao andar, comprimento midi | ✅ |
 | SAI-11 | Saia de cetim Nathalia (Morina) | Off-white pérola | Cetim acetinado fluido com brilho, cintura alta, corte enviesado, longa até o tornozelo. ✨ Mais festa; no trabalho só com suéter/blazer | ✅ chegou 19/11 |
+| SAI-12 | Saia midi com cinto (Zara) | Preta | Couro sintético (poliuretano) macio com brilho suave, cós franzido de elástico, cinto fino preto com fivela dourada, evasê fluida, midi. Tam. M | 📦 a caminho (5–6/01) |
+| SAI-13 | Saia drapeada xadrez ZW (Zara) | Caqui (xadrez marrom-acinzentado escuro com linhas finas rosa/vinho e bege) | Drapeado cruzado na lateral do quadril, cintura alta, reta, midi. Tam. P | 📦 a caminho (5–6/01) |
 | SAI-01 | Saia midi em camadas | Creme / off-white | Babados plissados em 5 camadas, tecido leve (tipo chiffon/tule), cintura alta, comprimento abaixo do joelho | ✅ |
 
 ## Calças
@@ -56,6 +59,7 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 | CAL-18 | Calça reta espinha de peixe (Zara) | Cinza mescla (preto e branco) | Alfaiataria em espinha de peixe miúda cinza, cintura alta, bolso traseiro embutido, perna reta, comprimento um pouco mais curto (no tornozelo) | ✅ |
 | CAL-19 | Legging de malha encorpada com vinco | Marrom chocolate | Malha encorpada tipo ponto roma (não é de academia), costura/vinco frontal, cintura alta, justa, longa | ✅ |
 | CAL-20 | Calça xadrez Edna (Morina) | Marrom (xadrez miúdo marrom e caramelo) | Alfaiataria xadrez príncipe de gales miúdo marrom, cintura alta, pregas, perna reta/levemente afunilada, longa | ✅ chegou 19/11 |
+| CAL-21 | Calça reta de crepe com aberturas (Zara) | Preta | Crepe fluido, cintura alta, perna reta ampla, pequenas fendas na barra, longa. Tam. P | 📦 a caminho (5–6/01) |
 | CAL-01 | Calça wide leg de couro sintético | Marrom café | Zara, R$ 279. Wide leg longa, cintura alta, pences frontais | 🛒 |
 | CAL-02 | Calça pantalona com pregas | Cinza-chumbo | Zara, R$ 359. Alfaiataria fluida, pregas, perna larga e comprida | 🛒 |
 
@@ -143,6 +147,7 @@ Descreva cor, tecido, modelagem e comprimento — quanto mais detalhe, mais fiel
 | BLA-07 | Blazer de malha (Zara) | Cinza mescla claro | Malha leve mesclada, lapela, sem botão (aberto), mangas dobradas com presilha e botão prateado (3/4), forro off-white, comprimento no quadril | ✅ |
 | BLA-08 | Blazer de alfaiataria (Amaro) | Off-white / creme | Crepe fluido, lapela pontuda larga, um botão marrom, bolsos com lapela, alongado (abaixo do quadril), caimento reto levemente oversized | ✅ |
 | BLA-09 | Blazer curto xadrez | Xadrez preto, branco, bege e vinho | Xadrez príncipe de gales miúdo, lapela, um botão, curto (cropped na cintura), manga longa, acinturado | ✅ |
+| BLA-10 | Blazer cruzado cintura balonê com ombreiras (Zara) | Preto | Alfaiataria trespassada, lapela pontuda, ombreiras marcadas, cintura franzida/balonê com recorte, bolsos com lapela, comprimento no quadril, botões pretos discretos. Tam. P | 📦 a caminho (5–6/01) |
 | COL-01 | Colete de alfaiataria | Cinza | Abotoado | ❓ |
 | COL-02 | Colete de alfaiataria curto | Preto | Decote V, botões, termina um pouco ACIMA da cintura | ✅ |
 | COL-03 | Colete de alfaiataria risca de giz (Marfinno) | Bege-creme com riscas pretas finas | Linho misto, riscas verticais pretas finas e espaçadas, decote V profundo, botões tartaruga, termina um pouco ABAIXO da cintura | ✅ |
